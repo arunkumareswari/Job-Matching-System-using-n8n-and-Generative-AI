@@ -1,0 +1,19 @@
+Write a professional cover letter in plain text format (no JSON).
+
+Candidate Name:{{ $('On form submission').item.json['Full Name'] }}
+Email:{{ $('On form submission').item.json['Email Address'] }}
+Job Role:{{ $('JD Analyzer ').item.json.output.job_title }}
+Target Company:{{ $('JD Analyzer ').item.json.output.company_name }}
+
+Job Description:{{ $('JD Analyzer ').item.json.output }}
+
+Resume Analysis:{{ $json.output }}
+
+Write a compelling, personalized cover letter that:
+1. Highlights relevant skills from the Resume
+2. Addresses the specific job requirements
+3. Shows enthusiasm for the role
+4. Is concise (300-400 words)
+5. Uses professional tone
+
+Return ONLY the cover letter text, no JSON wrapper.

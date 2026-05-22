@@ -1,0 +1,6 @@
+{
+  "skill_gaps": ["string"],
+  "resume_improvement": ["string"],
+  "optimized_resume": "string",
+  "match_score": 0
+}

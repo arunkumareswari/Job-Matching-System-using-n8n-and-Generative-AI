@@ -1,0 +1,22 @@
+{
+  "job_title": "Frontend Engineer",
+  "required_skills": ["HTML", "CSS", "React"],
+  "company_name": "IDFC First Bank",
+  "responsibilities": [
+    "Engage with the development team to identify technical roadblocks and recommend solutions",
+    "Help shape the technology stack and architecture of new features and applications",
+    "Identify, analyze and develop interfaces and integration flows",
+    "Develop software modules, review code, gather requirements, fix bugs, test and document implementations",
+    "Develop and deploy native code for customer-facing platforms",
+    "Explain complex technical issues to stakeholders and recommend solutions",
+    "Design system specifications, standards and programming solutions",
+    "Troubleshoot issues and provide bug fixes",
+    "Provide status updates and reporting metrics to leadership",
+    "Mentor junior developers and support skill development",
+    "Ensure efficient and effective delivery of business requirements"
+  ],
+  "location": "Chennai, India",
+  "experience_required": {
+    "type": ["string", "null"]
+  }
+}
